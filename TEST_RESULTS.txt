@@ -1,0 +1,6 @@
+Automated test record
+=====================
+Suite: tests/test_api_client.py
+Tests: 9
+Result: PASS (9/9)
+HTTP behavior: mocked; no live API contacted.
